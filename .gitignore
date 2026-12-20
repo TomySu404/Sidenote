@@ -1,0 +1,21 @@
+# SwiftPM, Xcode and local builds
+.build/
+.swiftpm/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+__pycache__/
+/dist/
+/tmp/
+
+# Local research, QA evidence and credentials
+/PRODUCT_DESIGN.md
+/RELEASE_TESTING.md
+/docs/local/
+/image*.png
+/release-*.png
+.env
+.env.*
+*.shiyedoc/
+*.pdf
+!/Resources/Sample/山野观察笔记.pdf

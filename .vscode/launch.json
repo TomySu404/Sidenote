@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:learning_notebook}",
+            "name": "Debug Sidenote",
+            "target": "Sidenote",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug Sidenote"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:learning_notebook}",
+            "name": "Release Sidenote",
+            "target": "Sidenote",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release Sidenote"
+        }
+    ]
+}
